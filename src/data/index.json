@@ -1,0 +1,77 @@
+{
+    "skills": [
+        {
+            "id": "1",
+            "src": "./img/product-chain-1.png",
+            "tittle": "Front-end",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique"
+        },
+        {
+            "id": "2",
+            "src": "./img/tag-1.png",
+            "tittle": "Back-end",
+            "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique"
+        },
+        {
+            "id": "3",
+            "src": "./img/feather-pen-2.png",
+            "tittle": "UI & UX Design",
+            "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique"
+        },
+        {
+            "id": "4",
+            "src": "./img/feather-pen-1.png",
+            "tittle": "Webflow development",
+            "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique"
+        }
+    ],
+    "portfolio": [
+        {
+            "id": "1",
+            "src": "./img/placeholder-image.png",
+            "tittle": "Ahouse",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique",
+            "link": "View In Github"
+        },
+        {
+            "id": "2",
+            "src": "./img/placeholder-image-1.png",
+            "tittle": "App Dashboard",
+            "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique",
+            "link": "View In Github"
+        },
+        {
+            "id": "3",
+            "src": "./img/placeholder-image-2.png",
+            "tittle": "easy Rentn",
+            "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique",
+            "link": "View In Github"
+        }
+    ],
+    "testimonials": [
+        {
+            "id": "1",
+            "count": "5",
+            "src": "./img/avatar-image.png",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique",
+            "author_name": "Dianne Russel",
+            "author_designation ": "Starbucks"
+        },
+        {
+            "id": "2",
+            "count": "5",
+            "src": "./img/avatar-image-1.png",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique",
+            "author_name": "Kristin Watson",
+            "author_designation ": "Louis Vuitton"
+        },
+        {
+            "id": "3",
+            "count": "5",
+            "src": "./img/avatar-image-2.png",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim eros elementum tristique",
+            "author_name": "Kathryn Murphy",
+            "author_designation ": "McDonald's"
+        }
+    ]
+}
